@@ -1,0 +1,3 @@
+Test-Command: /usr/bin/assi-local --version && python3 -I -B -c 'import assi.cli'
+Depends: @
+Restrictions: superficial

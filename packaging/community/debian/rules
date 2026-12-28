@@ -1,0 +1,11 @@
+#!/usr/bin/make -f
+
+export PYBUILD_SYSTEM = pyproject
+export PYBUILD_TEST_ARGS = -s tests -p 'test_*.py'
+export PYBUILD_DESTDIR = $(CURDIR)/debian/assi-local
+
+%:
+	dh $@ --buildsystem=pybuild
+
+override_dh_compress:
+	dh_compress -X.md -X.json

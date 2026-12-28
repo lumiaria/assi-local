@@ -1,0 +1,28 @@
+Source: assi-local
+Section: utils
+Priority: optional
+Maintainer: @CONTACT@
+Build-Depends:
+ debhelper-compat (= 13),
+ dh-sequence-python3,
+ pybuild-plugin-pyproject,
+ python3 (>= 3.11),
+ python3-prompt-toolkit (>= 3.0.36),
+ python3-prompt-toolkit (<< 4),
+ python3-setuptools (>= 68),
+Standards-Version: 4.7.4
+Rules-Requires-Root: no
+Homepage: https://github.com/lumiaria/assi-local
+
+Package: assi-local
+Architecture: all
+Depends:
+ ${misc:Depends},
+ ${python3:Depends},
+ python3 (>= 3.11),
+ python3-prompt-toolkit (>= 3.0.36),
+ python3-prompt-toolkit (<< 4),
+Description: terminal client for local Ollama chat and study drafts
+ Assi Local provides a terminal interface for local Ollama models.
+ It supports interactive conversations and study drafts linked to source
+ material. The service and models are supplied separately.

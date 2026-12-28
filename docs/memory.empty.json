@@ -1,0 +1,42 @@
+{
+  "format": "assi.memory",
+  "version": 1,
+  "categories": [
+    "aliases",
+    "courses",
+    "device",
+    "identity",
+    "preferences",
+    "sites"
+  ],
+  "fields": {
+    "records": [
+      "category",
+      "key",
+      "value",
+      "source",
+      "updated",
+      "checked"
+    ],
+    "revisions": [
+      "id",
+      "category",
+      "key",
+      "value",
+      "source",
+      "time"
+    ],
+    "meta": [
+      "key",
+      "value"
+    ],
+    "forgotten": [
+      "category",
+      "key"
+    ]
+  },
+  "records": [],
+  "revisions": [],
+  "meta": [],
+  "forgotten": []
+}
