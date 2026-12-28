@@ -1,0 +1,14 @@
+Package: assi-local
+Version: 5.4.18-1
+Section: utils
+Priority: optional
+Architecture: all
+Maintainer: lumiaria <126598941+lumiaria@users.noreply.github.com>
+Installed-Size: 117
+Depends: python3 (>= 3.11), python3-prompt-toolkit (>= 3.0.36), python3-prompt-toolkit (<< 4)
+Homepage: https://github.com/lumiaria/assi-local
+Description: Local terminal assistant for Ollama
+Filename: assi-local_5.4.18-1_all.deb
+Size: 32236
+SHA256: 5bdc45356fe736537437cedf39e1e7f32d64eb78de0da8aebbaaa37ad0903e39
+
